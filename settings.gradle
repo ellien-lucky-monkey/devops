@@ -1,0 +1,3 @@
+rootProject.name = 'devops'
+include 'devops-core'
+include 'devops-service'
